@@ -30,6 +30,8 @@ assessment-b/
 ├── data.json               ← All CV content — single source of truth
 ├── README.md               ← This file
 └── count_new_comments.sh   ← Bash script for counting // new: annotations
+____TeX main_final (1).tex
+____TeX main_final (1).tex 
 ```
 
 ---
