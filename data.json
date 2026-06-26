@@ -1,0 +1,62 @@
+{
+  "name": "Rafik Akaba",
+  "title": "Computer Science Student & Aspiring Full-Stack Developer",
+  "studentId": "39981983",
+  "course": "LZIFC005L Computer Science Ecosystems",
+  "university": "Lancaster University",
+  "email": "r.akaba@lancaster.ac.uk",
+  "github": "https://github.com/Rafik-111",
+  "linkedin": "https://linkedin.com/in/rafik-akaba",
+  "location": "Leipzig, Germany",
+  "about": "I am a first-year Computer Science student at Lancaster University, passionate about building clean, user-focused digital experiences. With a background in collaborative software development, I enjoy working at the intersection of design and technology — turning ideas into functional, elegant web applications. I thrive in team environments and I am constantly expanding my toolkit through hands-on projects and academic study.",
+  "heroTagline": "Code. Create. Innovate.",
+  "skills": [
+    { "category": "Languages", "items": ["HTML5", "CSS3", "JavaScript (ES6+)", "Python", "Java", "Bash"] },
+    { "category": "Frameworks & Tools", "items": ["Git & GitHub", "VS Code", "Three.js", "Node.js", "Linux CLI"] },
+    { "category": "Concepts", "items": ["Responsive Web Design", "JSON & APIs", "Version Control", "OOP", "Agile Collaboration"] },
+    { "category": "Soft Skills", "items": ["Team Collaboration", "Problem Solving", "Time Management", "Communication", "Adaptability"] }
+  ],
+  "education": [
+    {
+      "degree": "BSc Computer Science",
+      "institution": "Lancaster University",
+      "period": "2024 – Present",
+      "details": "Modules include: Computer Science Ecosystems, Fundamentals of Computer Science, Programming, Data Structures & Algorithms."
+    },
+    {
+      "degree": "A-Levels",
+      "institution": "Secondary School",
+      "period": "2022 – 2024",
+      "details": "Mathematics, Computer Science, Physics."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Interactive CV Portfolio — Assessment A",
+      "tech": ["HTML", "CSS", "JavaScript", "Git"],
+      "description": "A collaborative duo-portfolio website built with a partner, featuring dark/light mode, animated star background, team cards, and smooth navigation. Deployed via GitHub.",
+      "link": "https://github.com/Rafik-111/Interactive-CV"
+    },
+    {
+      "title": "Personal Portfolio — Assessment B",
+      "tech": ["HTML", "CSS", "JavaScript", "Three.js", "JSON"],
+      "description": "An advanced solo portfolio built with dynamic JSON data loading, an immersive Three.js particle hero section, scroll-triggered animations, and a fully responsive layout. This very site.",
+      "link": "#"
+    },
+    {
+      "title": "Bash Automation Toolkit",
+      "tech": ["Bash", "Linux CLI"],
+      "description": "A Bash script that automates code comment analysis — scanning HTML, CSS, and JS files for learning annotations and producing a structured report. Demonstrates command-line proficiency.",
+      "link": "https://github.com/Rafik-111/Interactive-CV"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Group Project Lead",
+      "organisation": "Lancaster University — LZIFC005L",
+      "period": "2024 – 2025",
+      "details": "Co-led the development of a collaborative portfolio website (Assessment A), managing Git version control, peer code review, and final deployment to GitHub."
+    }
+  ],
+  "interests": ["Open-source software", "UI/UX design", "Competitive programming", "Football", "Music production"]
+}

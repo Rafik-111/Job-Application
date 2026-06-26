@@ -1,0 +1,239 @@
+% ============================================================
+% main.tex — LZIFC005L Assessment B Reflection Report
+% Rafik Akaba | Student ID: 39981983
+% Lancaster University
+% Compile on Overleaf: paste this file, click Compile, Download PDF
+% ============================================================
+
+\documentclass[12pt, a4paper]{article}
+
+% ── Packages ────────────────────────────────────────────────
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{ragged2e}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{microtype}
+
+% ── Typography ───────────────────────────────────────────────
+\doublespacing
+\setlength{\parindent}{0.5in}
+\justifying
+
+% ── Colours ─────────────────────────────────────────────────
+\definecolor{primary}{RGB}{9, 70, 111}
+
+% ── Hyperlinks ───────────────────────────────────────────────
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    pdftitle={LZIFC005L Assessment B Reflection Report},
+    pdfauthor={Rafik Akaba}
+}
+
+% ── Section headings ─────────────────────────────────────────
+\titleformat{\section}{\large\bfseries\color{primary}}{\thesection.}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{primary}}{\thesubsection}{0.6em}{}
+
+% ── Header / footer ──────────────────────────────────────────
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Rafik Akaba \textbar\ Student ID: 39981983}
+\fancyhead[R]{\small LZIFC005L Assessment B}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\fancypagestyle{titlepage}{
+    \fancyhf{}
+    \renewcommand{\headrulewidth}{0pt}
+    \renewcommand{\footrulewidth}{0pt}
+}
+
+% ── Table helpers ────────────────────────────────────────────
+\newcolumntype{J}[1]{>{\justifying\arraybackslash}p{#1}}
+\renewcommand{\arraystretch}{1.5}
+
+% ============================================================
+\begin{document}
+
+% ── TITLE PAGE ───────────────────────────────────────────────
+\begin{titlepage}
+    \thispagestyle{titlepage}
+    \centering
+    \vspace*{1.5cm}
+    {\Large \textbf{Lancaster University}}\\[0.4cm]
+    {\large Department of Computing \& Communications}\\[2cm]
+    {\LARGE \textbf{LZIFC005L: Computer Science Ecosystems}}\\[0.5cm]
+    {\large Assessment B --- Reflection Report}\\[2.5cm]
+    {\Huge \textbf{Building My Portfolio:\\[0.3cm]
+    Reflections on AI-Assisted\\[0.3cm]
+    Web Development}}\\[2.5cm]
+    \begin{tabular}{rl}
+        \textbf{Name:}       & Rafik Akaba \\[0.3cm]
+        \textbf{Student ID:} & 39981983 \\[0.3cm]
+        \textbf{Course:}     & LZIFC005L Computer Science Ecosystems \\[0.3cm]
+        \textbf{Assessment:} & Assessment B (30\%) \\[0.3cm]
+        \textbf{Date:}       & \today \\
+    \end{tabular}
+    \vfill
+    {\small \textit{Approximate word count: 1,050 words (Sections 1--5)}}
+\end{titlepage}
+
+% ── Table of Contents ────────────────────────────────────────
+\newpage
+\tableofcontents
+\newpage
+
+% ============================================================
+% SECTION 1: INTRODUCTION
+% ============================================================
+\section{Introduction}
+
+For Assessment B of LZIFC005L, I created an interactive portfolio website on my own that works as a digital CV. The purpose of this project was to show my web development skills, demonstrate how I used AI tools in a transparent way, and reflect on my learning process. The website consists of two pages: a homepage (\texttt{index.html}) and a CV page (\texttt{cv.html}). Both pages use the same CSS and JavaScript files, and all the content is loaded from a single JSON file.
+
+The homepage includes a full-screen hero section created with Three.js, which is a JavaScript library for 3D graphics. This section displays three thousand animated particles that move in response to the user's mouse movements. Under the hero section, there is an About Me section, a summary of my skills, a preview of my projects, and a contact section. All of this information is loaded dynamically from \texttt{data.json}, so there is no personal information written directly into the HTML files. The CV page uses the same accordion-style sections from Assessment A, including education, skills, projects, work experience, and interests.
+
+The project is made up of several files. The \texttt{index.html} file contains the structure of the homepage, while \texttt{cv.html} contains the structure of the CV page. The \texttt{style.css} file is used for the design and keeps the same colour scheme, animated background, and dark mode feature from Assessment A. The \texttt{app.js} file contains the JavaScript code, including the Three.js animation, the \texttt{fetch()} request, functions for displaying content, the scroll-reveal effect, and the accordion functionality. The \texttt{data.json} file stores all the CV information in one place. There is also a Bash script called \texttt{count\_new\_comments.sh}, which counts all \texttt{new:} learning annotations in the project files and generates a report. Finally, the \texttt{README.md} file explains the project, provides setup instructions, and includes a record of the AI prompts used during development.
+
+% ============================================================
+% SECTION 2: AI TOOLS AND PROMPTS
+% ============================================================
+\section{AI Tools and Prompts}
+
+\subsection{Tools Used}
+
+The main AI tool I used during this project was \textbf{Claude}, developed by Anthropic and accessed through the Claude web interface. Claude is a large language model that can generate, explain, and debug code in different programming languages, as well as help with written content. I mainly used it as a coding assistant. I would explain what I wanted to build, review the code it generated, add my own \texttt{// new:} comments to show my understanding, and then adapt the code to fit my project.
+
+I also used \textbf{Grok} to help generate better prompts for Claude. Instead of asking Claude directly every time, I sometimes used Grok to create more detailed and structured prompts, which helped me get more useful responses and improved my overall workflow.
+
+\subsection{Full Prompt Log}
+
+The following prompts were submitted during the development of Assessment B, in the order they were used. Prompt 1 was submitted to Grok; all subsequent prompts were submitted to Claude.
+
+\textbf{Prompt 1 (Grok):} \textit{``As a prompt engineer, generate one prompt to Claude AI in which he can guide me through the assessment attached so I can get an A. The prompt needs to consist of clear task order and full explanation of the assessment and its AI use policy.''}
+
+\textbf{Prompt 2 (Claude):} \textit{``You are an expert full-stack developer and academic writing assistant specialising in helping computer science students achieve top grades. I need you to help me completely ace Lancaster University's LZIFC005L Assessment B (30\% of grade) by providing everything needed for Tasks 1--4, while strictly following the AI policy. For the website: fully co-developed with AI --- generate production-ready, clean, commented code. For the reflection report: generate only the LaTeX skeleton, structure, table, and placeholder sections. Every new code block must include the required inline comment. Generate all project files: index.html, cv.html, style.css, app.js, data.json. Make the portfolio visually consistent with Assessment A. Include a Three.js particle hero, dynamic JSON loading, dark mode, accordion CV sections, and a Bash script that counts new: annotations and saves the result to Rafik\_bash\_report.txt.''}
+
+\textbf{Prompt 3 (Claude):} \textit{``Use this word file content and write it as a LaTeX report to fulfil Task 4 of the assessment. Keep the comparison table as it is and replace the other sections with my own written content.''}
+
+% ============================================================
+% SECTION 3: COMPARISON TABLE
+% ============================================================
+\section{Comparison Table: Assessment A vs Assessment B}
+
+The table below compares my experience across both assessments using six key criteria.
+
+\vspace{0.5cm}
+
+\begin{table}[h!]
+\centering
+\caption{Assessment A (Manual) vs Assessment B (AI-Assisted)}
+\label{tab:comparison}
+\begin{tabularx}{\textwidth}{J{3.2cm} J{5.0cm} J{5.0cm}}
+\toprule
+\textbf{Criterion}
+    & \textbf{Assessment A (Manual)}
+    & \textbf{Assessment B (AI-Assisted)} \\
+\midrule
+
+Speed of development
+    & Slow. Each feature required individual research, trial and error, and debugging from scratch. Building the accordion took several hours.
+    & Significantly faster. A working Three.js particle hero and full dynamic JSON renderer were produced within one session. \\
+
+Code quality
+    & Functional but basic. CSS lacked variables in places; JS was minimal. Some inconsistencies in naming and structure.
+    & Higher baseline quality. AI produced consistent naming, CSS custom properties throughout, and well-structured functions. \\
+
+Understanding of the code
+    & Strong, because I wrote every line manually and had to understand it to make it work.
+    & Required extra effort. I had to read, annotate, and test each block to genuinely understand it rather than just accepting the output. \\
+
+Debugging difficulty
+    & Hard. Errors were common and I had limited reference points to diagnose them.
+    & Easier in most cases, but AI occasionally produced code that assumed a browser environment incompatible with \texttt{file://} loading, requiring independent debugging. \\
+
+Creativity
+    & Limited by my existing knowledge. Design ideas were constrained to what I already knew how to implement.
+    & Expanded. AI introduced Three.js, IntersectionObserver, and \texttt{localStorage} persistence --- tools I would not have independently reached for. \\
+
+Confidence with the output
+    & High. I knew exactly what everything did because I had built it myself.
+    & Mixed. Confident in the structure and functionality, but less certain of edge cases in the Three.js renderer until I tested them manually. \\
+
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================
+% SECTION 4: REFLECTION
+% ============================================================
+\section{Reflection}
+
+\subsection{Where did the AI help most?}
+
+AI was most helpful when managing the different parts of the project at the same time. Assessment B involved much more than building a website. I also had to create a Bash script, a JSON file, a README document, and a LaTeX report. Handling all these tasks together would have taken much longer if I had to learn everything from scratch on my own.
+
+Using AI allowed me to describe what I wanted in simple language and receive a working starting point. I could then read the code carefully, test it, make changes, and add annotations to explain what I had learned. This made it easier to understand new concepts and stay focused on completing the project.
+
+A specific example was the LaTeX report. I had never written a document in LaTeX before this assessment. I used Prompt 3 to ask Claude to convert my written content into a properly formatted LaTeX file with double spacing, 1-inch margins, a title page, a custom header showing my student ID, and a professional comparison table using the \texttt{booktabs} and \texttt{tabularx} packages. The output introduced me to packages I had not encountered before and helped me understand how LaTeX structures a document.
+
+\subsection{Where did the AI produce wrong, confusing, or unhelpful output?}
+
+One limitation I noticed was that AI often left incomplete sections that required personal input. For example, it sometimes generated placeholders such as ``Write your reflection here'' or ``Insert word count'' instead of providing finished content. This happened especially in the LaTeX report and the \texttt{data.json} file because those sections needed information that only I could provide.
+
+I also experienced a technical issue with the generated JavaScript code. The \texttt{app.js} file used the Fetch API to load data from the JSON file. When I first opened the website by double-clicking the HTML file, the fetch request failed because of a CORS error. The AI did not clearly explain that the project needed to run on a local server. I had to research the issue myself, learn why the Fetch API does not work properly with the \texttt{file://} protocol, and set up a local server to solve the problem. This was something I learned through my own investigation rather than from the AI.
+
+\subsection{What does your annotation count tell you?}
+
+The Bash script found 144 \texttt{new:} annotations across the project files. These included 41 annotations in HTML, 54 in CSS, and 49 in JavaScript. Compared with Assessment A, this is a much higher number because Assessment B introduced several new concepts and technologies.
+
+The annotations show that I engaged with a large amount of new material, including Three.js, the Fetch API, IntersectionObserver, CSS variables, and Bash scripting. However, the number itself does not automatically mean that I fully understood everything. It simply shows how many new concepts I encountered and took the time to document. The real learning came from reading the code, testing it, and explaining it in my own words through the annotation process.
+
+\subsection{What did you learn that the AI could not teach?}
+
+Some of the most important lessons came from practical experience rather than AI-generated explanations. A good example was learning about local servers and CORS errors. Reading about the issue was useful, but actually seeing the error appear in the browser and fixing it myself helped me understand it much better.
+
+I also learned that design decisions require human judgement. AI could generate working CSS, but it could not decide whether a page looked visually balanced or easy to use. I had to make decisions about font sizes, spacing, layout, and colour contrast by looking at the website myself and considering the user experience. These are areas where personal judgement and creativity are still very important.
+
+% ============================================================
+% SECTION 5: CONCLUSION
+% ============================================================
+\section{Conclusion}
+
+Using AI during development can be very helpful when it is used responsibly. After completing Assessment B, I believe AI works best as a tool that improves productivity and helps developers learn new skills more quickly. It allowed me to work with technologies such as Three.js, advanced CSS techniques, and LaTeX that I had little experience with before.
+
+At the same time, AI is not a replacement for understanding. The biggest risk is accepting generated code without taking the time to learn how it works. If a developer cannot explain, debug, or modify their own code, they may struggle when problems appear later. For this reason, I made sure to read, test, and understand the code before adding it to my project.
+
+Another limitation is that AI is not always complete. It can miss important details, especially when personal content, technical setup requirements, or design choices are involved. Throughout this project, I learned that using AI effectively is not only about writing good prompts. It is also about reviewing the output carefully, identifying what is missing, and making informed decisions yourself. I believe this ability to evaluate AI-generated content critically will become an important skill for future computing professionals.
+
+% ============================================================
+% REFERENCES
+% ============================================================
+\newpage
+\section*{References}
+\addcontentsline{toc}{section}{References}
+
+\begin{enumerate}
+    \item Anthropic. (2024). \textit{Claude AI Assistant}. Available at: \url{https://claude.ai} [Accessed: \today]
+
+    \item xAI. (2024). \textit{Grok AI Assistant}. Available at: \url{https://grok.com} [Accessed: \today]
+
+    \item Three.js. (2024). \textit{Three.js Documentation}. Available at: \url{https://threejs.org/docs/} [Accessed: \today]
+
+    \item Mozilla Developer Network. (2024). \textit{Fetch API}. Available at: \url{https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API} [Accessed: \today]
+
+    \item Mozilla Developer Network. (2024). \textit{Intersection Observer API}. Available at: \url{https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API} [Accessed: \today]
+
+    \item The LaTeX Project. (2024). \textit{LaTeX --- A Document Preparation System}. Available at: \url{https://www.latex-project.org} [Accessed: \today]
+
+    \item LinkedIn Learning. (2024). \textit{Learning the JavaScript Language}. Lancaster University. Available at: \url{https://www.linkedin.com/learning/} [Accessed: \today]
+\end{enumerate}
+
+\end{document}

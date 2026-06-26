@@ -1,0 +1,32 @@
+============================================================
+  ASSESSMENT B — NEW LEARNING COMMENT REPORT
+  Rafik Akaba | Student ID: 39981983
+  LZIFC005L Computer Science Ecosystems
+  Generated: Thursday 25 June 2026, 18:19:38
+============================================================
+
+── HTML FILES ──────────────────────────────────────────────
+  [HTML] /mnt/c/Users/rafik/Downloads/assessment-b-rafik-akaba/assessment-b-rafik-akaba/assessment-b/cv.html → 19 annotation(s)
+  [HTML] /mnt/c/Users/rafik/Downloads/assessment-b-rafik-akaba/assessment-b-rafik-akaba/assessment-b/index.html → 22 annotation(s)
+  SUBTOTAL HTML : 41 annotation(s) across 2 file(s)
+
+── CSS FILES ───────────────────────────────────────────────
+  [CSS] /mnt/c/Users/rafik/Downloads/assessment-b-rafik-akaba/assessment-b-rafik-akaba/assessment-b/style.css → 54 annotation(s)
+  SUBTOTAL CSS  : 54 annotation(s) across 1 file(s)
+
+── JAVASCRIPT FILES ─────────────────────────────────────────
+  [JS] /mnt/c/Users/rafik/Downloads/assessment-b-rafik-akaba/assessment-b-rafik-akaba/assessment-b/app.js → 49 annotation(s)
+  SUBTOTAL JS   : 49 annotation(s) across 1 file(s)
+
+============================================================
+  SUMMARY
+------------------------------------------------------------
+  HTML:                   41 annotation(s)
+  CSS:                    54 annotation(s)
+  JavaScript:             49 annotation(s)
+------------------------------------------------------------
+  GRAND TOTAL:           144 annotation(s)
+============================================================
+
+  Report saved to: Rafik_bash_report.txt
+============================================================

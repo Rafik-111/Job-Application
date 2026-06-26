@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!-- new: Assessment B solo portfolio — index.html homepage -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafik Akaba — Portfolio</title>
+    <!-- new: shared stylesheet matching Assessment A colour palette -->
+    <link rel="stylesheet" href="style.css">
+    <!-- new: Three.js CDN for immersive particle hero effect -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- new: GSAP CDN for scroll-triggered animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== HEADER / NAV — matches Assessment A style ===== -->
+    <!-- new: consistent header navigation carried over from Assessment A design -->
+    <header>
+        <div class="header-brand">
+            <span class="brand-logo">RA</span>
+            <span class="brand-name">Rafik Akaba</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="cv.html" class="nav-link">CV</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- new: dark/light mode toggle button from Assessment A -->
+        <button id="themeButton" aria-label="Toggle Dark Mode">🌘</button>
+    </nav>
+    </header>
+
+    <!-- ===== HERO SECTION — Three.js particle canvas ===== -->
+    <!-- new: immersive full-screen hero with Three.js particle field and mouse parallax -->
+    <section id="hero">
+        <!-- new: Three.js renders into this canvas element -->
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <!-- new: tagline loaded dynamically from data.json via app.js -->
+                <p class="hero-sub" id="hero-course">LZIFC005L — Computer Science Ecosystems</p>
+                <h1 id="hero-title"><!-- filled by JS --></h1>
+                <p class="hero-desc" id="hero-tagline"><!-- filled by JS --></p>
+                <div class="hero-buttons">
+                    <a href="cv.html" class="btn-primary">View My CV</a>
+                    <a href="#about" class="btn-secondary">About Me</a>
+                </div>
+            </div>
+        </div>
+        <!-- new: animated scroll indicator arrow -->
+        <div class="scroll-indicator">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <!-- new: about section content injected from data.json -->
+    <section id="about">
+        <div class="section-inner reveal">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <!-- new: about paragraph dynamically loaded from data.json -->
+                    <p id="about-text"><!-- filled by JS --></p>
+                    <ul class="about-meta" id="about-meta">
+                        <!-- new: key info list (university, email, location) from data.json -->
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <!-- new: animated floating card replacing static image for visual interest -->
+                    <div class="profile-card">
+                        <div class="profile-avatar">RA</div>
+                        <div class="profile-details">
+                            <h3 id="profile-name"><!-- filled by JS --></h3>
+                            <p id="profile-title"><!-- filled by JS --></p>
+                            <div class="profile-badges" id="profile-badges">
+                                <!-- new: skill badges rendered from data.json skills array -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SNAPSHOT ===== -->
+    <!-- new: skills snapshot section — categories rendered from data.json -->
+    <section id="skills-snap">
+        <div class="section-inner reveal">
+            <h2>Skills at a Glance</h2>
+            <div class="skills-grid" id="skills-snap-grid">
+                <!-- new: skill category cards built dynamically by app.js from data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS PREVIEW ===== -->
+    <!-- new: project cards dynamically generated from data.json projects array -->
+    <section id="projects-preview">
+        <div class="section-inner reveal">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid" id="projects-grid">
+                <!-- new: project cards injected here by app.js -->
+            </div>
+            <div style="text-align:center; margin-top: 2rem;">
+                <a href="cv.html" class="btn-primary">See Full CV →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT STRIP ===== -->
+    <!-- new: contact section with email and GitHub links from data.json -->
+    <section id="contact">
+        <div class="section-inner reveal">
+            <h2>Get In Touch</h2>
+            <p>I'm always open to collaboration, feedback, or just a good conversation about tech.</p>
+            <div class="contact-links" id="contact-links">
+                <!-- new: contact links rendered from data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER — matches Assessment A footer ===== -->
+    <!-- new: footer with same structure as Assessment A, date injected by JS -->
+    <footer>
+        <p>&copy; 2025 Rafik Akaba. Student ID: 39981983.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <p><span id="current-date"></span></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- new: Assessment B CV page — all content loaded dynamically from data.json -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafik Akaba — CV</title>
+    <!-- new: same shared stylesheet as index.html for visual consistency -->
+    <link rel="stylesheet" href="style.css">
+    <!-- new: GSAP for scroll-reveal animations on CV sections -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== HEADER / NAV — identical to index.html ===== -->
+    <!-- new: reused header component for consistent site navigation -->
+    <header>
+        <div class="header-brand">
+            <span class="brand-logo">RA</span>
+            <span class="brand-name">Rafik Akaba</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="cv.html" class="nav-link active">CV</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- new: dark mode toggle matching Assessment A themeButton -->
+        <button id="themeButton" aria-label="Toggle Dark Mode">🌘</button>
+    </header>
+
+    <!-- ===== CV HERO BANNER ===== -->
+    <!-- new: CV page hero banner with typewriter name effect (from Assessment A) -->
+    <section id="cv-hero">
+        <div class="cv-hero-inner">
+            <!-- new: name rendered with typewriter CSS animation, carried from Assessment A -->
+            <h1 id="cv-hero-name" class="typewriter"><!-- filled by JS --></h1>
+            <p id="cv-hero-title"><!-- filled by JS --></p>
+            <div class="cv-hero-meta" id="cv-hero-meta">
+                <!-- new: email, GitHub, location chips rendered from data.json -->
+            </div>
+            <!-- new: print/download button for professional CV printing -->
+            <button class="btn-primary" onclick="window.print()" style="margin-top:1.2rem;">
+                🖨️ Print / Download PDF
+            </button>
+        </div>
+    </section>
+
+    <!-- ===== CV MAIN CONTENT ===== -->
+    <main id="cv-main">
+
+        <!-- ===== EDUCATION ===== -->
+        <!-- new: education section — accordion style matching Assessment A cv sections -->
+        <section class="cv-section reveal">
+            <button class="section-toggle" aria-expanded="true" data-target="edu-content">
+                🎓 Education <span class="arrow rotated">▼</span>
+            </button>
+            <div class="cv-content" id="edu-content">
+                <!-- new: education entries built dynamically from data.json education array -->
+                <div id="education-list"></div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <!-- new: skills section with visual progress-style skill chips -->
+        <section class="cv-section reveal">
+            <button class="section-toggle" aria-expanded="true" data-target="skills-content">
+                ⚡ Skills <span class="arrow rotated">▼</span>
+            </button>
+            <div class="cv-content" id="skills-content">
+                <!-- new: skill category blocks rendered from data.json skills array -->
+                <div id="skills-list"></div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <!-- new: projects section with card layout and tech tag chips -->
+        <section class="cv-section reveal">
+            <button class="section-toggle" aria-expanded="true" data-target="projects-content">
+                🚀 Projects <span class="arrow rotated">▼</span>
+            </button>
+            <div class="cv-content" id="projects-content">
+                <!-- new: project entries built from data.json projects array -->
+                <div id="projects-list"></div>
+            </div>
+        </section>
+
+        <!-- ===== EXPERIENCE ===== -->
+        <!-- new: experience section with timeline layout -->
+        <section class="cv-section reveal">
+            <button class="section-toggle" aria-expanded="true" data-target="exp-content">
+                💼 Experience <span class="arrow rotated">▼</span>
+            </button>
+            <div class="cv-content" id="exp-content">
+                <!-- new: experience entries from data.json experience array -->
+                <div id="experience-list"></div>
+            </div>
+        </section>
+
+        <!-- ===== INTERESTS ===== -->
+        <!-- new: interests section rendered as tag chips from data.json -->
+        <section class="cv-section reveal">
+            <button class="section-toggle" aria-expanded="true" data-target="interests-content">
+                🎯 Interests <span class="arrow rotated">▼</span>
+            </button>
+            <div class="cv-content" id="interests-content">
+                <div id="interests-list" class="tag-list"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER — identical to index.html ===== -->
+    <!-- new: reused footer with live date from JS -->
+    <footer>
+        <p>&copy; 2025 Rafik Akaba. Student ID: 39981983.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <p><span id="current-date"></span></p>
+    </footer>
+
+</body>
+</html>
